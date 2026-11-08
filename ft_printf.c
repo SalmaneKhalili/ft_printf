@@ -6,7 +6,7 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 09:43:11 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/07 09:10:43 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/11/07 16:16:50 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,6 +67,8 @@ int	ft_printf(char const *input, ...)
 	int		n;
 	int		val;
 
+	if (!input)
+		return (-1);
 	va_start(args, input);
 	i = 0;
 	n = 0;
