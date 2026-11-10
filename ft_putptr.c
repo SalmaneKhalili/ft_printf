@@ -6,9 +6,10 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 13:58:03 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/07 08:59:34 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/11/10 08:33:45 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "ft_printf.h"
 
 int	ft_putptr(void *pt)

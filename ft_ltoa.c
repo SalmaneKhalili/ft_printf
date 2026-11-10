@@ -6,7 +6,7 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 14:18:32 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/07 09:02:01 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/11/10 08:27:28 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,9 +44,9 @@ static char	*ft_handle_zero(void)
 
 char	*ft_ltoa(long n)
 {
-	long long	nb;
-	size_t		count;
-	char		*str;
+	long	nb;
+	size_t	count;
+	char	*str;
 
 	nb = n;
 	if (n == 0)

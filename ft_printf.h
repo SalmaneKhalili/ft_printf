@@ -6,7 +6,7 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 09:37:43 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/07 08:53:27 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/11/10 08:33:29 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 
-int		ft_printf(const char *s, ...);
+int		ft_printf(const char *input, ...);
 int		ft_putchr(char c);
 int		ft_putstri(char *str);
 int		ft_putptr(void *ptr);
