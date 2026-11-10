@@ -6,7 +6,7 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 09:43:11 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/07 16:16:50 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/11/10 08:23:02 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,16 +74,13 @@ int	ft_printf(char const *input, ...)
 	n = 0;
 	while (input[i])
 	{
+		if (input[i] == '%' && input[i + 1] == '\0')
+			return (ft_end_printf(&args, -1));
 		if (input[i] == '%')
-		{
-			if (input[i + 1] == '\0')
-				return (ft_end_printf(&args, -1));
-			else
-				val = ft_handle_type(input[++i], &args);
-			i++;
-		}
+			val = ft_handle_type(input[++i], &args);
 		else
-			val = ft_putchr(input[i++]);
+			val = ft_putchr(input[i]);
+		i++;
 		if (val == -1)
 			return (ft_end_printf(&args, val));
 		n += val;
