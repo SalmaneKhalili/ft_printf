@@ -6,7 +6,7 @@
 /*   By: salkhali <salkhali@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 14:07:02 by salkhali          #+#    #+#             */
-/*   Updated: 2026/11/10 08:32:15 by salkhali         ###   ########.fr       */
+/*   Updated: 2026/12/12 09:01:58 by salkhali         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,10 +22,6 @@ int	ft_putnmbr(long nb)
 		return (-1);
 	c = ft_putstri(str);
 	if (c == -1)
-	{
-		free(str);
-		return (c);
-	}
-	free(str);
-	return (c);
+		return (free(str), c);
+	return (free(str), c);
 }
